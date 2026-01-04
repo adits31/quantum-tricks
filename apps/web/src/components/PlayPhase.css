@@ -1,0 +1,122 @@
+.play-phase {
+  padding: 2rem;
+  text-align: center;
+}
+
+.play-phase h3 {
+  margin-bottom: 0.5rem;
+  color: var(--color-azure);
+}
+
+.play-card-selection {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.play-card {
+  width: 80px;
+  height: 112px;
+  background-color: var(--bg-card);
+  border: 3px solid var(--border);
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  padding: 0;
+  position: relative;
+}
+
+.play-card.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.play-card:not(.disabled):hover {
+  border-color: var(--color-azure);
+  transform: translateY(-4px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.play-card.selected {
+  border-color: var(--color-lime);
+  background-color: rgba(132, 204, 22, 0.2);
+  transform: translateY(-8px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.play-card-rank {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.no-moves-badge {
+  position: absolute;
+  bottom: 0.25rem;
+  font-size: 0.625rem;
+  color: var(--color-crimson);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.band-selection {
+  margin-bottom: 2rem;
+}
+
+.band-selection h4 {
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+}
+
+.band-buttons {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.band-button {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border: 3px solid transparent;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  color: white;
+  min-width: 120px;
+}
+
+.band-button.band-azure {
+  background-color: var(--color-azure);
+}
+
+.band-button.band-lime {
+  background-color: var(--color-lime);
+  color: black;
+}
+
+.band-button.band-amber {
+  background-color: var(--color-amber);
+  color: black;
+}
+
+.band-button.band-crimson {
+  background-color: var(--color-crimson);
+}
+
+.band-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.band-button.selected {
+  border-color: white;
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}

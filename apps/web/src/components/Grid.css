@@ -1,0 +1,90 @@
+.grid {
+  overflow-x: auto;
+}
+
+.grid-table {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background-color: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 2px;
+  min-width: min-content;
+}
+
+.grid-row {
+  display: flex;
+  gap: 2px;
+}
+
+.grid-cell {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-dark);
+  font-size: 0.875rem;
+  font-weight: 600;
+  position: relative;
+}
+
+.grid-corner {
+  background-color: var(--bg-card);
+}
+
+.grid-rank-header {
+  background-color: var(--bg-hover);
+  color: var(--text-secondary);
+}
+
+.grid-band-header {
+  width: 70px;
+  color: white;
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.grid-band-header.band-azure {
+  background-color: var(--color-azure);
+}
+
+.grid-band-header.band-lime {
+  background-color: var(--color-lime);
+  color: black;
+}
+
+.grid-band-header.band-amber {
+  background-color: var(--color-amber);
+  color: black;
+}
+
+.grid-band-header.band-crimson {
+  background-color: var(--color-crimson);
+}
+
+.grid-cell.occupied {
+  background-color: var(--bg-hover);
+}
+
+.grid-cell.blocked {
+  background-color: var(--bg-card);
+  opacity: 0.5;
+}
+
+.marker {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.blocked-icon {
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+  opacity: 0.5;
+}

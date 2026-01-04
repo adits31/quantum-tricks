@@ -1,0 +1,107 @@
+.hand-container {
+  background-color: var(--bg-hover);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.hand-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.hand-header h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.locks {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.locks-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.lock-indicators {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.lock-indicator {
+  width: 28px;
+  height: 28px;
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: white;
+  border: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.lock-indicator.band-azure {
+  background-color: var(--color-azure);
+}
+
+.lock-indicator.band-lime {
+  background-color: var(--color-lime);
+  color: black;
+}
+
+.lock-indicator.band-amber {
+  background-color: var(--color-amber);
+  color: black;
+}
+
+.lock-indicator.band-crimson {
+  background-color: var(--color-crimson);
+}
+
+.lock-indicator.used {
+  opacity: 0.3;
+  position: relative;
+}
+
+.lock-indicator.used::after {
+  content: '×';
+  position: absolute;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.hand {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.card-in-hand {
+  width: 60px;
+  height: 84px;
+  background-color: var(--bg-card);
+  border: 2px solid var(--border);
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  transition: transform 0.2s;
+}
+
+.card-in-hand:hover {
+  transform: translateY(-4px);
+}

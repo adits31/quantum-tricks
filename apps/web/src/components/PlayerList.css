@@ -1,0 +1,102 @@
+.player-list-game {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.player-card {
+  background-color: var(--bg-hover);
+  border: 2px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  transition: all 0.2s;
+}
+
+.player-card.active {
+  border-color: var(--color-azure);
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.player-card.me {
+  background-color: rgba(59, 130, 246, 0.1);
+}
+
+.player-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.player-card-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.me-badge {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-left: 0.5rem;
+}
+
+.turn-indicator {
+  color: var(--color-azure);
+  font-size: 1.25rem;
+}
+
+.player-card-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.625rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stat-value {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.player-card-locks {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.mini-lock {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  transition: opacity 0.2s;
+}
+
+.mini-lock.band-azure {
+  background-color: var(--color-azure);
+}
+
+.mini-lock.band-lime {
+  background-color: var(--color-lime);
+}
+
+.mini-lock.band-amber {
+  background-color: var(--color-amber);
+}
+
+.mini-lock.band-crimson {
+  background-color: var(--color-crimson);
+}
+
+.mini-lock.used {
+  opacity: 0.2;
+}

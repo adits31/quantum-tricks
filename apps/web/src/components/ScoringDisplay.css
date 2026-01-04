@@ -1,0 +1,158 @@
+.scoring-display {
+  padding: 2rem;
+}
+
+.scoring-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.scoring-header h3 {
+  color: var(--color-lime);
+  margin-bottom: 0.5rem;
+}
+
+.game-over-title {
+  font-size: 2rem;
+  background: linear-gradient(
+    135deg,
+    var(--color-azure),
+    var(--color-lime),
+    var(--color-amber),
+    var(--color-crimson)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: rainbow 3s linear infinite;
+}
+
+@keyframes rainbow {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+
+.scoring-table {
+  overflow-x: auto;
+  margin-bottom: 2rem;
+}
+
+.scoring-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.scoring-table th,
+.scoring-table td {
+  padding: 0.75rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.scoring-table th {
+  background-color: var(--bg-hover);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.scoring-table tbody tr:hover {
+  background-color: var(--bg-hover);
+}
+
+.glitch-row {
+  background-color: rgba(220, 38, 38, 0.1);
+}
+
+.player-name-cell {
+  text-align: left !important;
+  font-weight: 600;
+}
+
+.winner-badge {
+  margin-left: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.match-yes {
+  color: var(--color-lime);
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.match-no {
+  color: var(--text-secondary);
+  font-size: 1.25rem;
+}
+
+.cluster-size {
+  color: var(--color-lime);
+  font-weight: 600;
+}
+
+.no-cluster {
+  color: var(--text-secondary);
+}
+
+.round-points {
+  font-weight: 600;
+}
+
+.round-points .positive {
+  color: var(--color-lime);
+}
+
+.round-points .negative {
+  color: var(--color-crimson);
+}
+
+.total-points {
+  font-size: 1.125rem;
+}
+
+.next-round-hint {
+  text-align: center;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.winner-announcement {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(
+    135deg,
+    rgba(59, 130, 246, 0.2),
+    rgba(132, 204, 22, 0.2)
+  );
+  border-radius: 0.75rem;
+  border: 2px solid var(--color-lime);
+  animation: pulse 2s infinite;
+}
+
+.winner-announcement h2 {
+  font-size: 2rem;
+  color: var(--color-lime);
+  margin-bottom: 0.5rem;
+}
+
+.winner-score {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.02);
+    opacity: 0.95;
+  }
+}

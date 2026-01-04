@@ -1,0 +1,22 @@
+{
+  "name": "quantum-trick-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multiplayer quantum trick-taking game",
+  "scripts": {
+    "dev": "pnpm --parallel --filter \"./apps/*\" dev",
+    "build": "pnpm -r build",
+    "test": "pnpm --filter \"./packages/game-engine\" test",
+    "test:coverage": "pnpm --filter \"./packages/game-engine\" test:coverage",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

@@ -1,0 +1,63 @@
+.phase-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.phase-container h3 {
+  margin-bottom: 1rem;
+  color: var(--color-azure);
+}
+
+.phase-instructions {
+  margin-bottom: 2rem;
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.phase-message {
+  padding: 2rem;
+  color: var(--text-secondary);
+  font-size: 1.125rem;
+  font-style: italic;
+}
+
+.card-selection {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.selectable-card {
+  width: 80px;
+  height: 112px;
+  background-color: var(--bg-card);
+  border: 3px solid var(--border);
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  padding: 0;
+}
+
+.selectable-card:hover {
+  border-color: var(--color-azure);
+  transform: translateY(-4px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.selectable-card.selected {
+  border-color: var(--color-lime);
+  background-color: rgba(132, 204, 22, 0.2);
+  transform: translateY(-8px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.card-rank-large {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}

@@ -1,0 +1,100 @@
+.trick-display {
+  background-color: var(--bg-hover);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  min-height: 200px;
+}
+
+.trick-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.trick-header h4 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.trick-led-band {
+  font-size: 0.875rem;
+}
+
+.trick-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+}
+
+.trick-empty p {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.trick-plays {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.trick-play {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.play-card {
+  width: 80px;
+  height: 112px;
+  background-color: var(--bg-card);
+  border: 2px solid var(--border);
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.play-card-rank {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.play-card-band {
+  font-size: 0.75rem;
+}
+
+.play-player {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.trick-winner {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background-color: rgba(132, 204, 22, 0.2);
+  border: 1px solid var(--color-lime);
+  border-radius: 0.5rem;
+  text-align: center;
+  color: var(--color-lime);
+  animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

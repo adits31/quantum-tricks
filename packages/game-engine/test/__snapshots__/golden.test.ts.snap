@@ -1,0 +1,51 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Golden Tests - 3 Players > should have deterministic scoring for full round with seed 99999 1`] = `
+[
+  "player-0:Azure:1",
+]
+`;
+
+exports[`Golden Tests - 3 Players > should produce expected outcome for seed 12345 1`] = `
+[
+  1,
+  2,
+  2,
+  3,
+  3,
+  4,
+  4,
+  4,
+  5,
+  6,
+]
+`;
+
+exports[`Golden Tests - 4 Players > should produce expected outcome for seed 54321 1`] = `
+[
+  1,
+  2,
+  3,
+  4,
+  4,
+  5,
+  6,
+  7,
+  8,
+  8,
+]
+`;
+
+exports[`Golden Tests - 5 Players > should produce expected outcome for seed 11111 1`] = `
+[
+  2,
+  2,
+  3,
+  4,
+  4,
+  5,
+  6,
+  9,
+  9,
+]
+`;
